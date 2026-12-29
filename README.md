@@ -1,4 +1,4 @@
----
+<!-- ---metadata---
 name: engelism
 description: >
   AI-powered camera override protocol generator for architectural photography.
@@ -13,7 +13,7 @@ metadata:
   stack: React 19, TypeScript, Vite 7, Tailwind CSS v4
   status: stable
 compatibility: Requires Node.js 20+. At least one AI provider API key (Google Gemini, OpenAI, or Anthropic).
----
+-->
 
 # Engelism
 
